@@ -1,6 +1,6 @@
-# Welcome to the Georgia Tech Center for Health and Humanitarian Systems: COVID-19 wiki!
+# Welcome to the Georgia Tech Center for Health and Humanitarian Systems wiki!
 
-**To view:**
+**Material Related to COVID-19:**
 * The Impact of Social Distancing on COVID19 Spread: State of Georgia Case Study: [click here](<https://pkeskinocak.github.io/COVID19GA/>).
 
 * The Covid19 Projections and Recommendations in Georgia Executive Summary, [click here](https://github.com/pkeskinocak/Center-for-Health-and-Humanitarian-Systems/wiki/Covid19-Projections-and-Recommendations-in-Georgia).
